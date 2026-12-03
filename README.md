@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/pramodkv16/leetcodejava/tree/master/1480-running-sum-of-1d-array) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/pramodkv16/leetcodejava/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3046-split-the-array](https://github.com/pramodkv16/leetcodejava/tree/master/3046-split-the-array) |
+| [3866-first-unique-even-element](https://github.com/pramodkv16/leetcodejava/tree/master/3866-first-unique-even-element) |
 ## Math
 |  |
 | ------- |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pramodkv16/leetcodejava/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3046-split-the-array](https://github.com/pramodkv16/leetcodejava/tree/master/3046-split-the-array) |
+| [3866-first-unique-even-element](https://github.com/pramodkv16/leetcodejava/tree/master/3866-first-unique-even-element) |
 ## String
 |  |
 | ------- |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [3046-split-the-array](https://github.com/pramodkv16/leetcodejava/tree/master/3046-split-the-array) |
+| [3866-first-unique-even-element](https://github.com/pramodkv16/leetcodejava/tree/master/3866-first-unique-even-element) |
 ## Two Pointers
 |  |
 | ------- |
