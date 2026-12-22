@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/pramodkv16/leetcodejava/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/pramodkv16/leetcodejava/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/pramodkv16/leetcodejava/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/pramodkv16/leetcodejava/tree/master/0136-single-number) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/pramodkv16/leetcodejava/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/pramodkv16/leetcodejava/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
