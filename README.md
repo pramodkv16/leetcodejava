@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/pramodkv16/leetcodejava/tree/master/0014-longest-common-prefix) |
 | [0066-plus-one](https://github.com/pramodkv16/leetcodejava/tree/master/0066-plus-one) |
 | [0136-single-number](https://github.com/pramodkv16/leetcodejava/tree/master/0136-single-number) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/pramodkv16/leetcodejava/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Newton's Method
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/pramodkv16/leetcodejava/tree/master/0011-container-with-most-water) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pramodkv16/leetcodejava/tree/master/0344-reverse-string) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
