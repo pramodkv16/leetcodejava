@@ -10,8 +10,6 @@ class Solution {
             }
             if(innerCount % 2 == 0) {
                 count++;
-            } else {
-                innerCount = 0;
             }
         }
         return count;
