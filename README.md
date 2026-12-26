@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pramodkv16/leetcodejava/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/pramodkv16/leetcodejava/tree/master/1480-running-sum-of-1d-array) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/pramodkv16/leetcodejava/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/pramodkv16/leetcodejava/tree/master/2828-check-if-a-string-is-an-acronym-of-words) |
 | [3046-split-the-array](https://github.com/pramodkv16/leetcodejava/tree/master/3046-split-the-array) |
 | [3866-first-unique-even-element](https://github.com/pramodkv16/leetcodejava/tree/master/3866-first-unique-even-element) |
