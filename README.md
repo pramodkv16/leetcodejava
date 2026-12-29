@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0704-binary-search](https://github.com/pramodkv16/leetcodejava/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pramodkv16/leetcodejava/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3046-split-the-array](https://github.com/pramodkv16/leetcodejava/tree/master/3046-split-the-array) |
 | [3866-first-unique-even-element](https://github.com/pramodkv16/leetcodejava/tree/master/3866-first-unique-even-element) |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0912-sort-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
 ## Prefix Sum
