@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0704-binary-search](https://github.com/pramodkv16/leetcodejava/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0912-sort-an-array) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/pramodkv16/leetcodejava/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pramodkv16/leetcodejava/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -91,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/pramodkv16/leetcodejava/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/pramodkv16/leetcodejava/tree/master/0704-binary-search) |
 ## Newton's Method
 |  |
@@ -111,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pramodkv16/leetcodejava/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
 | [1332-remove-palindromic-subsequences](https://github.com/pramodkv16/leetcodejava/tree/master/1332-remove-palindromic-subsequences) |
 ## Database
@@ -129,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
+| [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0912-sort-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0912-sort-an-array) |
