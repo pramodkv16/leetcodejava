@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/pramodkv16/leetcodejava/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/pramodkv16/leetcodejava/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/pramodkv16/leetcodejava/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/pramodkv16/leetcodejava/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/pramodkv16/leetcodejava/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pramodkv16/leetcodejava/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Hash Table
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/pramodkv16/leetcodejava/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/pramodkv16/leetcodejava/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/pramodkv16/leetcodejava/tree/master/0704-binary-search) |
 ## Newton's Method
@@ -126,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/pramodkv16/leetcodejava/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/pramodkv16/leetcodejava/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 ## Sorting
 |  |
@@ -133,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pramodkv16/leetcodejava/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/pramodkv16/leetcodejava/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
