@@ -4,7 +4,9 @@ class Solution {
         int j;
         for(j = i + 1; j <= nums.length - 1; j++) {
             if(nums[i] != nums[j]) {
+                int temp = nums[i + 1];
                 nums[i + 1] = nums[j];
+                nums[j] = temp;
                 i++;
             }
         }
