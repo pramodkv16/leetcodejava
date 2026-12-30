@@ -1,22 +1,14 @@
 class Solution {
     public int singleNumber(int[] nums) {
-        HashMap<Integer, Integer> map = new HashMap<>();
-        int occurance = 1;
-        for(int i = 0; i < nums.length; i++) {
-            int val = nums[i];
-            if(map.containsKey(val)) {
-                map.put(val, occurance + 1);
-            } else {
-                map.put(val, occurance);
-            }
+        HashMap<Integer, Integer> hm = new HashMap<>();
+        for(int i = 0; i <= nums.length - 1; i++) {
+            hm.put(nums[i], hm.getOrDefault(nums[i], 0) + 1);
         }
-        for (int i = 0; i < nums.length; i++) {
-            int num = nums[i];
-            if (map.get(num) == 1) {
-                return num;
+        for(int i = 0; i <= nums.length - 1; i++) {
+            if(hm.get(nums[i]) == 1) {
+                return nums[i];
             }
         }
         return -1;
-
     }
 }
