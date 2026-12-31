@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0704-binary-search](https://github.com/pramodkv16/leetcodejava/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/pramodkv16/leetcodejava/tree/master/0912-sort-an-array) |
+| [0941-valid-mountain-array](https://github.com/pramodkv16/leetcodejava/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0977-squares-of-a-sorted-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pramodkv16/leetcodejava/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/pramodkv16/leetcodejava/tree/master/1480-running-sum-of-1d-array) |
