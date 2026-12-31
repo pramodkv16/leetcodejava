@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/pramodkv16/leetcodejava/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/pramodkv16/leetcodejava/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/pramodkv16/leetcodejava/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/pramodkv16/leetcodejava/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/pramodkv16/leetcodejava/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/pramodkv16/leetcodejava/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/pramodkv16/leetcodejava/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pramodkv16/leetcodejava/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/pramodkv16/leetcodejava/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/pramodkv16/leetcodejava/tree/master/0509-fibonacci-number) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pramodkv16/leetcodejava/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/pramodkv16/leetcodejava/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/pramodkv16/leetcodejava/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/pramodkv16/leetcodejava/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/pramodkv16/leetcodejava/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/pramodkv16/leetcodejava/tree/master/0349-intersection-of-two-arrays) |
